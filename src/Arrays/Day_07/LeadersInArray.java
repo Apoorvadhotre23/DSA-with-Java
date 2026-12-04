@@ -1,4 +1,4 @@
-package Arrays.Day11;
+package Arrays.Day_07;
 
 public class LeadersInArray {
 
