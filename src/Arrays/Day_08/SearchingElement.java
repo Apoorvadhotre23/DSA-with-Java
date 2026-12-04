@@ -1,4 +1,4 @@
-package Arrays.Day8;
+package Arrays.Day_08;
 
 public class SearchingElement {
 
